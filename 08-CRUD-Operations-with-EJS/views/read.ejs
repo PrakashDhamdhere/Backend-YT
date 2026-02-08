@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="main w-full min-h-screen bg-zinc-900 p-10">
+        <a href="/" class="text-blue-400 tracking-tighter">Go Back to Home</a>
+        <h1 class="text-2xl tracking-tighter font-semibold m-1 mt-2">All Users</h1>
+        <div class="users flex gap-3 flex-wrap">
+            <% if(users.length > 0){%>
+                <% users.forEach((val)=>{%>
+                    <div class="user bg-zinc-800 w-48 p-3 rounded-md">
+                        <div class="bg-zinc-700 h-40 overflow-hidden">
+                            <img class="w-full h-full object-cover hover:scale-105 transition-all duration-500" src="<%=val.image%>" alt="">
+                        </div>
+                        <h1 class="text-lg font-semibold mt-2 line-clamp-1 text-ellipsis" title="<%=val.name%>"><%=val.name%></h1>
+                        <h2 class="text-md text-zinc-300 line-clamp-1 text-ellipsis" title="<%=val.email%>"><%=val.email%></h2>
+                        <div class="flex justify-between mt-1">
+                            <a href="/edit/<%=val._id%>" class="text-yellow-300 hover:text-yellow-400">edit</a>
+                            <a href="/delete/<%=val._id%>" class="text-red-300 hover:text-red-500">delete</a>
+                        </div>
+                    </div>
+                <%})%>
+            <%} else {%>
+                    <h1 class="text-2xl text-zinc-400 font-bold mt-2">No User Yet...</h1>
+            <%}%>
+            
+        </div>
+    </div>
+
+    <script src="/javascripts/script.js"></script>
+</body>
+</html>

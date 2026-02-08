@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+    <div class="main bg-zinc-900 w-full min-h-screen pb-5 text-white pt-10">
+        <div class=" w-[80%] mx-auto pb-10 text-xl bg-zinc-800">
+            <div class="flex justify-between items-center bg-zinc-700 px-5 py-3">
+                <a href="/" class="tracking-tighter text-lg bg-zinc-800 px-2 py-1 rounded-md mx-2 opacity-75 hover:opacity-100">Go Back</a>
+                <div>
+                    <a href="/renamepage/<%=filename%>" class="tracking-tighter text-lg bg-zinc-800 px-2 py-1 rounded-md mx-2 opacity-75 hover:opacity-100">Rename</a>
+                    <a href="/delete/<%=filename%>" class="tracking-tighter text-lg bg-red-700 px-2 py-1 rounded-md mx-2 opacity-75 hover:bg-red-600">Delete</a>
+                </div>
+            </div>
+            <div class="mt-7 px-5">
+                <h1 class="font-bold"><%=filename%></h1>
+                <p class="mt-1"><%=data%></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/javascripts/script.js"></script>
+</body>
+</html>

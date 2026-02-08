@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="main w-full min-h-screen bg-zinc-900 p-10">
+        <div>
+            <a href="/read" class="text-blue-400 tracking-tighter">Go to all users</a>
+            <h1 class="text-2xl tracking-tighter font-semibold my-2">Update User</h1>
+            <form action="/update/<%=user._id%>" method="post">
+                <input required type="text" name="name" value="<%=user.name%>" placeholder="Name" class="mr-1 border-2 border-zinc-300 px-4 py-1 rounded-md outline-none">
+                <input required type="text" name="email" value="<%=user.email%>" placeholder="Email" class="mx-1 border-2 border-zinc-300 px-4 py-1 rounded-md outline-none">
+                <input type="text" name="image" value="<%=user.image%>" placeholder="Image URL" class="mx-1 border-2 border-zinc-300 px-4 py-1 rounded-md outline-none">
+                <input type="submit" value="Update Profile" class="mx-1 font-semibold px-4 py-1 bg-yellow-500 hover:bg-yellow-400 text-black rounded-md">
+            </form>
+        </div>
+    </div>
+
+    <script src="/javascripts/script.js"></script>
+</body>
+</html>

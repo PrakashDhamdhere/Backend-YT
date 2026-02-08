@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="w-full h-screen bg-zinc-900 p-5">
+        <div class="h-full flex flex-col justify-center items-center pb-30">
+            <form action="/login" method="post" class="flex flex-col w-80 gap-2 bg-zinc-700 p-3 rounded-md">
+                <h1 class="text-center font-semibold text-xl">Login Account</h1>
+                <!-- <input required type="text" name="username" placeholder="username" class="px-3 py-1 font-semibold outline-none bg-zinc-700 rounded-md border-1 border-zinc-400"> -->
+                <input required type="email" name="email" placeholder="email" class="px-3 py-1 font-semibold outline-none bg-zinc-700 rounded-md border-1 border-zinc-400">
+                <input required type="password" name="password" placeholder="password" class="px-3 py-1 font-semibold outline-none bg-zinc-700 rounded-md border-1 border-zinc-400">
+                <div class="flex items-center justify-end">
+                    <%if(msg){%>
+                        <h1 class="text-red-400 tracking-tighter w-fit bg-zinc-900 px-2 py-1 rounded-md">email and password is wrong <a class="text-sm text-zinc-200 hover:text-zinc-100 font-bold ml-2" href="/login">✕</a></h1>
+                    <%}%>
+                </div>
+                <input type="submit" value="Login" class="px-3 py-1 font-semibold bg-blue-600 hover:bg-blue-500 rounded-md mt-2">
+            </form>
+            <h3 class="text-zinc-300 tracking-tighter mt-2">Have an account? <a class="underline text-blue-500" href="/">Sign Up</a></h3>
+        </div>
+    </div>
+</body>
+</html>

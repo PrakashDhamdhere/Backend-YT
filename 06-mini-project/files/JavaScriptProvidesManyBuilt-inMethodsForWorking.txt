@@ -1,0 +1,1 @@
+JavaScript provides many built-in methods for working with strings. These functions are accessed through the string variable and always return a new string or value without modifying the original string, as strings are immutable in JavaScript. 

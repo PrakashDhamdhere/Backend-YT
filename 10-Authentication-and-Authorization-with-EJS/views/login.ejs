@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="w-full h-screen bg-zinc-900 p-5">
+        <div class="h-full flex flex-col justify-center items-center pb-30">
+            <form action="/login" method="post" class="flex flex-col w-80 gap-2 bg-zinc-700 p-3 rounded-md">
+                <h1 class="text-center font-semibold text-xl">Login Your Account</h1>
+                <input required type="email" name="email" placeholder="email" class="px-3 py-1 font-semibold outline-none bg-zinc-700 rounded-md border-1 border-zinc-400">
+                <input required type="password" name="password" placeholder="password" class="px-3 py-1 font-semibold outline-none bg-zinc-700 rounded-md border-1 border-zinc-400">
+                <%if(err){%>
+                    <div class="flex justify-end">
+                        <p class="w-fit text-right text-red-400 font-semibold px-2 rounded text-sm">User not found <a href="/login" class="text-red-400 rounded-full px-1">X</a></p>
+                    </div>
+                <%}%>
+                <input type="submit" value="Login" class="px-3 py-1 font-semibold outline-none bg-blue-600 hover:bg-blue-500 rounded-md mt-2">
+            </form>
+            <h3 class="text-zinc-300 tracking-tighter mt-2">Have an account? <a class="underline text-blue-500" href="/signup">Sign In</a></h3>
+        </div>
+    </div>
+</body>
+</html>
